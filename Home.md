@@ -3,7 +3,7 @@ Welcome to the Excel-dynamic-array-RSG wiki!
 =Random_String_Generator(,,,,,,)
 (intMinANSI, intMaxANSI, intMinLength, intMaxLength, intCountOfStrings, strCaseSelection, strANSIRangeSelection) 
 
-You can restrict the output by selecting min/max ANSI, min/max string length, alpha case (Both, Upper, Lower) and/or a predefined range of characters (Alpha, Numeric, Alphanumeric, All).  No parameter is “optional” but all have defaults so may be passed empty.
+You can control the output by selecting min/max ANSI, min/max string length, alpha case (Both, Upper, Lower) and/or a predefined range of characters (Alpha, Numeric, Alphanumeric, All).  No parameter is “optional” but all have defaults so may be passed empty.
 
 For example, one million strings of ASCII printing characters between length 3 and 100 is written
 =Random_String_Generator(33,126,3,100,1000000,,)
